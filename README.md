@@ -33,8 +33,7 @@ inicial genérico, e o conteúdo nasce do onboarding e do uso.
 O catálogo de boas-vindas em `client/src/App.tsx` (`CATALOG`) traz
 **títulos fictícios de exemplo**, sem capas embutidas — troque pelos títulos
 reais (e artes) que fizerem sentido pra você. A única arte embutida é o gato
-tigrado usado como mascote/avatar. Este export não traz licença definida;
-escolha uma antes de aceitar contribuições.
+tigrado usado como mascote/avatar. Licença MIT — veja o arquivo `LICENSE`.
 
 ## Arquitetura
 
