@@ -1,0 +1,8 @@
+{
+  "description": "Hub pessoal de mídia: feed de novidades, aba Hoje, Acompanhando, recomendações em deck com teto de 50 pendentes e títulos colecionáveis de gato.",
+  "entry": "client/dist/index.html",
+  "name": "Hub",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "hub"
+}

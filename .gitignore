@@ -1,0 +1,47 @@
+# Dependências e caches
+node_modules/
+.bun-cache/
+
+# Builds
+dist/
+client/dist/
+server/dist/
+.space-build/
+.space-build-cvm/
+*.tsbuildinfo
+client/.tsbuildinfo*
+server/.tsbuildinfo*
+
+# Dados locais (nunca versionar: é a vida do usuário)
+app.db
+app.db-shm
+app.db-wal
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+blobs/
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# SDK local do runtime Muse (fornecido fora do repositório)
+vendor/*.tgz
+
+# Artefatos internos de construção/auditoria
+.harness/
+audits/
+client/dist-cvm/
+.xmds-icon
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# Sistema/editor
+.DS_Store
+.idea/
+.vscode/
